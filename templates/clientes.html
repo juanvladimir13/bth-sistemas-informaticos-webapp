@@ -1,0 +1,28 @@
+<div class="container mt-3 mb-5">
+  <h1 class="fs-4"><?= count($rows) ?> Clientes registrados</h1>
+  <div class="table-responsive mt-3">
+    <table class="table table-sm table-striped table-hover">
+      <thead>
+      <tr>
+        <th width="25">Nombres</th>
+        <th width="25">Apellidos</th>
+        <th width="10">Celular</th>
+        <th width="10">Celular Corporativo</th>
+        <th width="30">Empresa</th>
+      </tr>
+      </thead>
+
+      <tbody>
+      <?php foreach ($rows as $cliente): ?>
+      <tr>
+        <td> <?= $cliente['nombres'] ?></td>
+        <td> <?= $cliente['apellidos'] ?></td>
+        <td> <?= $cliente['celular_personal'] ?></td>
+        <td> <?= $cliente['celular_empresa'] ?></td>
+        <td><?= $cliente['empresa'] ?></td>
+      </tr>
+      <?php endforeach; ?>
+      </tbody>
+    </table>
+  </div>
+</div>
