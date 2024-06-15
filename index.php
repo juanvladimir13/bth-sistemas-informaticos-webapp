@@ -13,7 +13,7 @@ use App\Controllers\CServicio;
 
 $uri = $_SERVER['REQUEST_URI'] ?? '';
 
-if ($uri == '/servicios') {
+if ($uri == '/' || $uri == '') {
     $controller = new CServicio();
     if ($_SERVER['REQUEST_METHOD'] === 'GET') {
         $controller->showIndex();
