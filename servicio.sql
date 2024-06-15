@@ -3,7 +3,7 @@ create table cliente (
 	nombres varchar(30) not null,
 	apellidos varchar(30) not null,
 	celular_personal varchar(8) not null,
-	celular_empresa varchar(8) not null,
+	celular_empresa varchar(8),
 	empresa varchar(25)
 )
 
