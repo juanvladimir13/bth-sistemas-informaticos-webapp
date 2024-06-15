@@ -52,5 +52,4 @@ class CServicio
         $rows = $this->model->fetchAll();
         $this->view->showIndex($rows);
     }
-
 }
