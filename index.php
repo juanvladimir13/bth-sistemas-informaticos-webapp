@@ -27,7 +27,7 @@ if ($uri == '/proforma') {
     }
 
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-        $request = [...$_POST];
+        $request = $_POST;
         $controller->store($request);
     }
 }
@@ -39,7 +39,7 @@ if ($uri == '/smjv/servicio') {
     }
 
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-        $request = [...$_POST];
+        $request = $_POST;
         $controller->store($request);
     }
 }
