@@ -38,10 +38,10 @@ if ($uri == '/smjv/servicio') {
         $controller->showForm();
     }
 
-    if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    /*if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $request = $_POST;
         $controller->store($request);
-    }
+    }*/
 }
 
 if ($uri == '/smjv/cliente') {
