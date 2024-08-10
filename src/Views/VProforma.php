@@ -13,13 +13,13 @@ class VProforma
 {
     public function showForm(array $servicios)
     {
-        $content = './templates/proforma.html';
-        include './templates/base.html';
+        $content = '../templates/proforma.html';
+        include '../templates/base.html';
     }
 
     public function showProforma(array $proforma, array $cliente, array $servicios)
     {
-        $content = './templates/comprobante.html';
-        include './templates/base.html';
+        $content = '../templates/comprobante.html';
+        include '../templates/base.html';
     }
 }

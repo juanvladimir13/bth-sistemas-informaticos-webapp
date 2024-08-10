@@ -13,7 +13,7 @@ class VCliente
 {
     public function showIndex(array $rows): void
     {
-        $content = './templates/clientes.html';
-        include './templates/base.html';
+        $content = '../templates/clientes.html';
+        include '../templates/base.html';
     }
 }

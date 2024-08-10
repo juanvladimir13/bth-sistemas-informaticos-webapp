@@ -14,19 +14,19 @@ class VServicio
 
     public function showForm(array $rows): void
     {
-        $content = './templates/servicio.html';
-        include './templates/base.html';
+        $content = '../templates/servicio.html';
+        include '../templates/base.html';
     }
 
     public function showData(array $data, array $rows): void
     {
-        $content = './templates/servicio.html';
-        include './templates/base.html';
+        $content = '../templates/servicio.html';
+        include '../templates/base.html';
     }
 
     public function showIndex(array $rows): void
     {
-        $content = './templates/servicios.html';
-        include './templates/base.html';
+        $content = '../templates/servicios.html';
+        include '../templates/base.html';
     }
 }

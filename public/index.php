@@ -5,7 +5,7 @@
  * @link https://github.com/juanvladimir13
  */
 
-require './vendor/autoload.php';
+require '../vendor/autoload.php';
 
 use App\Controllers\CCliente;
 use App\Controllers\CProforma;
@@ -32,19 +32,19 @@ if ($uri == '/proforma') {
     }
 }
 
-if ($uri == '/smjv/servicio') {
+if ($uri == '/servicio') {
     $controller = new CServicio();
     if ($_SERVER['REQUEST_METHOD'] === 'GET') {
         $controller->showForm();
     }
 
-    /*if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $request = $_POST;
         $controller->store($request);
-    }*/
+    }
 }
 
-if ($uri == '/smjv/cliente') {
+if ($uri == '/cliente') {
     $controller = new CCliente();
     if ($_SERVER['REQUEST_METHOD'] === 'GET') {
         $controller->showIndex();
