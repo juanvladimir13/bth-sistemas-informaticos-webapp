@@ -7,26 +7,28 @@
 
 declare(strict_types=1);
 
-namespace App\Models;
+namespace SistemasInformaticos\Servicios\Http\Models;
 
 use PGDatabase\Postgres;
 
-class MServicio
+class MCliente
 {
-    private const TABLE_NAME = 'public.servicio';
+    private const TABLE_NAME = 'public.cliente';
     private int $id;
-    private string $nombre;
-    private string $descripcion;
-    private int $precio_aproximado;
-    private int $tiempo_entrega;
+    private string $nombres;
+    private string $apellidos;
+    private string $celular_personal;
+    private string $celular_empresa;
+    private string $empresa;
 
     public function setData(array $data): void
     {
         $this->id = \array_key_exists('id', $data) ? (int)$data['id'] : 0;
-        $this->nombre = \array_key_exists('nombre', $data) ? $data['nombre'] : '';
-        $this->descripcion = \array_key_exists('descripcion', $data) ? $data['descripcion'] : '';
-        $this->precio_aproximado = \array_key_exists('precio_aproximado', $data) ? (int)$data['precio_aproximado'] : 0;
-        $this->tiempo_entrega = \array_key_exists('tiempo_entrega', $data) ? (int)$data['tiempo_entrega'] : 1;
+        $this->nombres = \array_key_exists('nombres', $data) ? $data['nombres'] : '';
+        $this->apellidos = \array_key_exists('apellidos', $data) ? $data['apellidos'] : '';
+        $this->celular_personal = \array_key_exists('celular_personal', $data) ? $data['celular_personal'] : '';
+        $this->celular_empresa = \array_key_exists('celular_empresa', $data) ? $data['celular_empresa'] : '';
+        $this->empresa = \array_key_exists('empresa', $data) ? $data['empresa'] : '';
     }
 
     public function save(): array
@@ -49,7 +51,7 @@ class MServicio
 
     public function fetchAll(int $limit = 0): array
     {
-        $query = sprintf('SELECT * FROM %s ORDER BY nombre ', self::TABLE_NAME);
+        $query = sprintf('SELECT * FROM %s ORDER BY apellidos ', self::TABLE_NAME);
         $query .= $limit > 0 ? "LIMIT $limit;" : ';';
         return Postgres::fetchAll($query);
     }
@@ -57,11 +59,11 @@ class MServicio
     public function getData(): array
     {
         return [
-            'nombre' => strtoupper(trim($this->nombre)),
-            'descripcion' => strtoupper(trim($this->descripcion)),
-            'precio_aproximado' => $this->precio_aproximado,
-            'tiempo_entrega' => $this->tiempo_entrega
+            'nombres' => strtoupper(trim($this->nombres)),
+            'apellidos' => strtoupper(trim($this->apellidos)),
+            'celular_personal' => trim($this->celular_personal),
+            'celular_empresa' => trim($this->celular_empresa),
+            'empresa' => strtoupper(trim($this->empresa))
         ];
     }
-
 }

@@ -7,10 +7,10 @@
 
 declare(strict_types=1);
 
-namespace App\Controllers;
+namespace SistemasInformaticos\Servicios\Http\Controllers;
 
-use App\Models\MServicio;
-use App\Views\VServicio;
+use SistemasInformaticos\Servicios\Http\Models\MServicio;
+use SistemasInformaticos\Servicios\Http\Views\VServicio;
 
 class CServicio
 {

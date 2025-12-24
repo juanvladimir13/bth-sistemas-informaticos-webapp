@@ -7,13 +7,13 @@
 
 declare(strict_types=1);
 
-namespace App\Controllers;
+namespace SistemasInformaticos\Servicios\Http\Controllers;
 
-use App\Models\MCliente;
-use App\Models\MDetalleProforma;
-use App\Models\MProforma;
-use App\Models\MServicio;
-use App\Views\VProforma;
+use SistemasInformaticos\Servicios\Http\Models\MCliente;
+use SistemasInformaticos\Servicios\Http\Models\MDetalleProforma;
+use SistemasInformaticos\Servicios\Http\Models\MProforma;
+use SistemasInformaticos\Servicios\Http\Models\MServicio;
+use SistemasInformaticos\Servicios\Http\Views\VProforma;
 
 class CProforma
 {

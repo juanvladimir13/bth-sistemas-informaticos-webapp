@@ -7,9 +7,9 @@
 
 require '../vendor/autoload.php';
 
-use App\Controllers\CCliente;
-use App\Controllers\CProforma;
-use App\Controllers\CServicio;
+use SistemasInformaticos\Servicios\Http\Controllers\CCliente;
+use SistemasInformaticos\Servicios\Http\Controllers\CProforma;
+use SistemasInformaticos\Servicios\Http\Controllers\CServicio;
 
 $uri = $_SERVER['REQUEST_URI'] ?? '';
 

@@ -7,10 +7,10 @@
 
 declare(strict_types=1);
 
-namespace App\Controllers;
+namespace SistemasInformaticos\Servicios\Http\Controllers;
 
-use App\Models\MCliente;
-use App\Views\VCliente;
+use SistemasInformaticos\Servicios\Http\Models\MCliente;
+use SistemasInformaticos\Servicios\Http\Views\VCliente;
 
 class CCliente
 {
